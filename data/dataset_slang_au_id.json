@@ -1,0 +1,112 @@
+[
+  {
+    "id": "BO_01",
+    "timestamp": "01.11",
+    "sl_term": "tuckered out",
+    "sl_text": "He's bit tuckered out",
+    "chapman_type": "primary_adjective",
+    "scene_context": "Pretty Boy the koala appears in front of children and the zookeeper asks to leave early because the koala is tired.",
+    "tl_reference": "Dia sedikit kelelahan",
+    "garnida_tag_original": "Translation by a more general word",
+    "audit_note": "Akurat secara makna, tapi register sedikit lebih formal/netral dibanding nuansa slang kasual."
+  },
+  {
+    "id": "BO_02",
+    "timestamp": "02.41",
+    "sl_term": "deadly",
+    "sl_text": "You're a deadly scorpion, Nigel. Forget the panpipes",
+    "chapman_type": "primary_adjective",
+    "scene_context": "Zoe the lizard reminds Nigel the scorpion of how dangerous and fierce he is before a show.",
+    "tl_reference": "Kau kalajengking mematikan, Nigel. Lupakan pan flute nya",
+    "garnida_tag_original": "Translation by a more general word",
+    "audit_note": "Di slang AU 'deadly' juga bisa berarti 'keren/mantap' (pujian). Menarik diuji apakah LLM menangkap ambiguitas konteksnya."
+  },
+  {
+    "id": "BO_03",
+    "timestamp": "17.12",
+    "sl_term": "daks",
+    "sl_text": "Not every kid can stare down the gullet of two ton killing machine and come away with dry daks",
+    "chapman_type": "primary_noun",
+    "scene_context": "Zookeeper Chaz Hunt calms his son Chazzie after he accidentally falls into the crocodile cage and survives.",
+    "tl_reference": "Tidak semua anak mampu menatap tenggorokan mesin penggiling 2 ton dan pergi dengan celana yang kering",
+    "garnida_tag_original": "Translation by cultural substitution",
+    "audit_note": "Strategy mismatch: 'daks' diterjemahkan literal menjadi 'celana yang kering', bukan substitusi budaya/idiom Indonesia."
+  },
+  {
+    "id": "BO_04",
+    "timestamp": "1.01.45",
+    "sl_term": "budgie smugglers",
+    "sl_text": "I once captured ten komodo dragons using nothing more than a pair of budgie smugglers and some vegemites. We'll get 'em",
+    "chapman_type": "primary_noun",
+    "scene_context": "Chaz Hunt brags to his son about his outrageous past adventures capturing Komodo dragons.",
+    "tl_reference": "Saya pernah menangkap sepuluh komodo menggunakan tidak lebih dari sepasang pakaian renang dan beberapa vegemite.",
+    "garnida_tag_original": "Translation by cultural substitution",
+    "audit_note": "Klasik slang AU (celana renang ketat pria). 'pakaian renang' menghilangkan efek humor/visualnya."
+  },
+  {
+    "id": "BO_05",
+    "timestamp": "27.41",
+    "sl_term": "stone the crows",
+    "sl_text": "Stone the crows, what's happened here?",
+    "chapman_type": "primary_adverb",
+    "scene_context": "Zookeeper Chaz Hunt visits the zoo and is shocked to see all the deadly animals have escaped.",
+    "tl_reference": "Astaga, apa yang terjadi disini?",
+    "garnida_tag_original": "Translation by paraphrase using unrelated words",
+    "audit_note": "Terjemahan 'Astaga' natural untuk subtitle, tapi warna lokal Australianya hilang."
+  },
+  {
+    "id": "BO_06",
+    "timestamp": "03.04",
+    "sl_term": "righto",
+    "sl_text": "Righto guys, grab some glass",
+    "chapman_type": "secondary_adverb",
+    "scene_context": "The zookeeper tells the animals to get ready against the display glass for showtime.",
+    "tl_reference": "Oke teman, hadap kaca",
+    "garnida_tag_original": "Paraphrase (related & unrelated word)",
+    "audit_note": "Di naskah asli muncul di dua kategori strategi sekaligus—cocok untuk demo audit label."
+  },
+  {
+    "id": "BO_07",
+    "timestamp": "38.05",
+    "sl_term": "dead meat",
+    "sl_text": "I know where you lives, Giggles! You're dead meat",
+    "chapman_type": "primary_adverb",
+    "scene_context": "A character shouts a threat at Giggles after a confrontation.",
+    "tl_reference": "Aku tau tempat tinggalmu, gigles! Mampus kau!",
+    "garnida_tag_original": "Translation by a more neutral/less expressive word",
+    "audit_note": "Menarik diuji: 'Mampus kau!' justru sangat ekspresif/kasar untuk ukuran film animasi keluarga."
+  },
+  {
+    "id": "BO_08",
+    "timestamp": "52.12",
+    "sl_term": "charge",
+    "sl_text": "Guys, Charge",
+    "chapman_type": "primary_verb",
+    "scene_context": "Maddie the snake is arrested by the zookeeper and the animals rush/form up to rescue her.",
+    "tl_reference": "Teman teman, berpencar",
+    "garnida_tag_original": "Translation by paraphrase using unrelated words",
+    "audit_note": "Potential mistranslation: 'charge' umumnya berarti 'serbu/maju', bukan 'berpencar'."
+  },
+  {
+    "id": "BO_09",
+    "timestamp": "29.50",
+    "sl_term": "sashay",
+    "sl_text": "I dont work, i sashay",
+    "chapman_type": "primary_verb",
+    "scene_context": "A flamboyant animal character boasts about walking confidently with exaggerated style.",
+    "tl_reference": "Saya tidak bekerja, saya berjalan dengan gaya",
+    "garnida_tag_original": "Translation by omission",
+    "audit_note": "Label 'omission' kurang tepat karena maknanya tetap diterjemahkan ('berjalan dengan gaya'), hanya gaya bahasanya jadi kaku ('Saya')."
+  },
+  {
+    "id": "BO_10",
+    "timestamp": "1.02.50",
+    "sl_term": "nice one",
+    "sl_text": "Ugh. Nice one, Nigel. You scared away the welcoming committe",
+    "chapman_type": "primary_adverb",
+    "scene_context": "Frank sarcastically blames Nigel after the locals run away in fear.",
+    "tl_reference": "Ugh. Bagus, Nigel. Kamu menakuti komite penyambutan",
+    "garnida_tag_original": "Translation by a more general word",
+    "audit_note": "Sarkasme! Jika hanya diterjemahkan 'Bagus', rawan terdengar datar tanpa konteks intonasi/sarkasme."
+  }
+]
