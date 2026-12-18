@@ -1,0 +1,122 @@
+[
+  {
+    "id": "BO_01",
+    "sl_term": "tuckered out",
+    "cultural_slang_fidelity": 3,
+    "contextual_grounding": 4,
+    "subtitle_register_fit": 4,
+    "overall_score": 82,
+    "verdict": "needs_polish",
+    "failure_mode": "overly_formal_register",
+    "diagnostic_evidence": "The reference translation 'kelelahan' is accurate but feels slightly too formal for a zookeeper talking casually to children about a tired koala.",
+    "suggested_localization_id": "Dia udah kecapekan"
+  },
+  {
+    "id": "BO_02",
+    "sl_term": "deadly",
+    "cultural_slang_fidelity": 2,
+    "contextual_grounding": 4,
+    "subtitle_register_fit": 4,
+    "overall_score": 75,
+    "verdict": "needs_polish",
+    "failure_mode": "loss_of_colloquial_punch",
+    "diagnostic_evidence": "The reference translation uses 'mematikan' which captures the literal danger but misses the distinct Australian colloquial flair of 'deadly' used as an intensifier.",
+    "suggested_localization_id": "Kau kalajengking sangar, Nigel. Lupakan pan flute itu"
+  },
+  {
+    "id": "BO_03",
+    "sl_term": "daks",
+    "cultural_slang_fidelity": 1,
+    "contextual_grounding": 2,
+    "subtitle_register_fit": 2,
+    "overall_score": 45,
+    "verdict": "strategy_mismatch",
+    "failure_mode": "literal_translation",
+    "diagnostic_evidence": "Translating 'daks' as 'celana' misses the idiomatic humor of soiling oneself in fear after facing a crocodile.",
+    "suggested_localization_id": "Tidak semua anak bisa menatap langsung mesin pembunuh dua ton dan selamat tanpa mengompol di celana"
+  },
+  {
+    "id": "BO_04",
+    "sl_term": "budgie smugglers",
+    "cultural_slang_fidelity": 1,
+    "contextual_grounding": 2,
+    "subtitle_register_fit": 3,
+    "overall_score": 45,
+    "verdict": "needs_polish",
+    "failure_mode": "loss_of_humor",
+    "diagnostic_evidence": "The translation 'pakaian renang' completely flattens the vivid comedic imagery of the iconic Australian slang 'budgie smugglers'.",
+    "suggested_localization_id": "celana ketat renang"
+  },
+  {
+    "id": "BO_05",
+    "sl_term": "stone the crows",
+    "cultural_slang_fidelity": 1,
+    "contextual_grounding": 4,
+    "subtitle_register_fit": 5,
+    "overall_score": 65,
+    "verdict": "needs_polish",
+    "failure_mode": "loss_of_local_color",
+    "diagnostic_evidence": "The reference translation 'Astaga' correctly captures the shock of seeing escaped zoo animals for the subtitle register, but completely flattens the distinct Australian exclamation 'stone the crows'.",
+    "suggested_localization_id": "Ya ampun, apa yang terjadi di sini?"
+  },
+  {
+    "id": "BO_06",
+    "sl_term": "righto",
+    "cultural_slang_fidelity": 3,
+    "contextual_grounding": 4,
+    "subtitle_register_fit": 4,
+    "overall_score": 75,
+    "verdict": "needs_polish",
+    "failure_mode": "register_stiffness",
+    "diagnostic_evidence": "The reference translation 'Oke teman, hadap kaca' adequately captures the instruction in the scene, but misses the casual Australian urgency of 'Righto' and 'grab some glass'.",
+    "suggested_localization_id": "Oke kawan-kawan, merapat ke kaca"
+  },
+  {
+    "id": "BO_07",
+    "sl_term": "dead meat",
+    "cultural_slang_fidelity": 4,
+    "contextual_grounding": 5,
+    "subtitle_register_fit": 5,
+    "overall_score": 90,
+    "verdict": "faithful",
+    "failure_mode": "none",
+    "diagnostic_evidence": "The translation 'Mampus kau!' captures the aggressive threat of being 'dead meat' perfectly within the dramatic confrontation scene.",
+    "suggested_localization_id": "Habis kau!"
+  },
+  {
+    "id": "BO_08",
+    "sl_term": "charge",
+    "cultural_slang_fidelity": 0,
+    "contextual_grounding": 0,
+    "subtitle_register_fit": 2,
+    "overall_score": 15,
+    "verdict": "mistranslation",
+    "failure_mode": "antonym_substitution",
+    "diagnostic_evidence": "The reference translation 'berpencar' (scatter) directly contradicts the rescue action where animals charge forward together.",
+    "suggested_localization_id": "Ayo, serbu!"
+  },
+  {
+    "id": "BO_09",
+    "sl_term": "sashay",
+    "cultural_slang_fidelity": 2,
+    "contextual_grounding": 3,
+    "subtitle_register_fit": 2,
+    "overall_score": 58,
+    "verdict": "needs_polish",
+    "failure_mode": "over_formal_register",
+    "diagnostic_evidence": "The reference translation fails to capture the flamboyant, effortless attitude of 'sashay' due to stiff pronouns and literal wording.",
+    "suggested_localization_id": "Gue nggak kerja, gue melenggang manja"
+  },
+  {
+    "id": "BO_10",
+    "sl_term": "nice one",
+    "cultural_slang_fidelity": 2,
+    "contextual_grounding": 2,
+    "subtitle_register_fit": 3,
+    "overall_score": 50,
+    "verdict": "needs_polish",
+    "failure_mode": "loss_of_sarcastic_nuance",
+    "diagnostic_evidence": "Translating 'nice one' simply as 'Bagus' loses the sarcastic blame intended by Frank.",
+    "suggested_localization_id": "Ugh. Sialan, Nigel. Kamu malah menakuti panitia penyambutannya"
+  }
+]
