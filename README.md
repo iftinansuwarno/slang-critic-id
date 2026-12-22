@@ -7,7 +7,7 @@ Diagnostic localization evaluation framework for Australian English (AU) slang t
 - `data/dataset_slang_au_id.json`: Curated AU-to-ID slang dataset with timestamps, scene context, and audit notes.
 - `slang_critic.py`: Gemini API evaluator using Pydantic structured outputs (`SlangCritique`).
 - `.github/workflows/evaluate.yml`: Manual GitHub Actions workflow (`workflow_dispatch`) that commits generated reports back to the repo.
-- `requirements.txt` — Python dependencies (`google-genai`, `pydantic`).
+- `requirements.txt`: Python dependencies (`google-genai`, `pydantic`).
 - `outputs/critique_results.json`: Per-item diagnostic scores and evidence (generated after running the workflow).
 - `outputs/report.md`: Summary markdown table of scores, verdicts, failure modes, and suggested localizations.
 
