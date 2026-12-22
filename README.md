@@ -4,21 +4,21 @@ Diagnostic localization evaluation framework for Australian English (AU) slang t
 
 ## Repository Structure
 
-- `data/dataset_slang_au_id.json` — Curated AU-to-ID slang dataset with timestamps, scene context, and audit notes.
-- `slang_critic.py` — Gemini API evaluator using Pydantic structured outputs (`SlangCritique`).
-- `.github/workflows/evaluate.yml` — Manual GitHub Actions workflow (`workflow_dispatch`) that commits generated reports back to the repo.
+- `data/dataset_slang_au_id.json`: Curated AU-to-ID slang dataset with timestamps, scene context, and audit notes.
+- `slang_critic.py`: Gemini API evaluator using Pydantic structured outputs (`SlangCritique`).
+- `.github/workflows/evaluate.yml`: Manual GitHub Actions workflow (`workflow_dispatch`) that commits generated reports back to the repo.
 - `requirements.txt` — Python dependencies (`google-genai`, `pydantic`).
-- `outputs/critique_results.json` — Per-item diagnostic scores and evidence (generated after running the workflow).
-- `outputs/report.md` — Summary markdown table of scores, verdicts, failure modes, and suggested localizations.
+- `outputs/critique_results.json`: Per-item diagnostic scores and evidence (generated after running the workflow).
+- `outputs/report.md`: Summary markdown table of scores, verdicts, failure modes, and suggested localizations.
 
 ## Evaluation Rubric
 
 Each entry is evaluated across four diagnostics:
 
-- **Cultural Slang Fidelity (`0–5`)** — Captures AU slang nuance and humor without stiff literalism.
-- **Contextual Grounding (`0–5`)** — Fits character dynamics, tone, and scene action.
-- **Subtitle Register Fit (`0–5`)** — Natural for short subtitles or dialogue without over-explaining.
-- **Overall Score (`0–100`)** — Paired with a `verdict`, `failure_mode`, `diagnostic_evidence`, and `suggested_localization_id`.
+- **Cultural Slang Fidelity (`0–5`)**: Captures AU slang nuance and humor without stiff literalism.
+- **Contextual Grounding (`0–5`)**: Fits character dynamics, tone, and scene action.
+- **Subtitle Register Fit (`0–5`)**: Natural for short subtitles or dialogue without over-explaining.
+- **Overall Score (`0–100`)**: Paired with a `verdict`, `failure_mode`, `diagnostic_evidence`, and `suggested_localization_id`.
 
 ## Setup & Usage
 
