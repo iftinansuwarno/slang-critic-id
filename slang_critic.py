@@ -29,12 +29,12 @@ def evaluate_item(item: dict) -> dict:
 
     Item:
     - ID: {item['id']} ({item.get('timestamp', item['id'].split('/')[-1])})
-    - Slang term: {item['sl_term']} ({item['chapman_type']})
-    - Source text (EN): {item['sl_text']}
-    - Scene context: {item['scene_context']}
-    - Reference translation (ID): {item['tl_reference']}
-    - Original Garnida tag: {item['garnida_tag_original']}
-    - Thesis audit note: {item['audit_note']}
+    - Slang term: {item.get('slang_term', item.get('sl_term', ''))} ({item.get('slang_type', item.get('chapman_type', ''))})
+    - Source text (EN): {item.get('source_sl', item.get('sl_text', ''))}
+    - Scene context: {item.get('context', item.get('scene_context', ''))}
+    - Reference translation (ID): {item.get('target_tl', item.get('tl_reference', ''))}
+    - Original Garnida tag: {item.get('strategy', item.get('garnida_tag_original', ''))}
+    - Thesis audit note: {item.get('audit_note', '')}
 
     Evaluate the reference translation using these 4 diagnostic criteria:
     1. cultural_slang_fidelity (0-5): Captures AU slang nuance/humor without stiff literalism.
