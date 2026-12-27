@@ -28,7 +28,7 @@ def evaluate_item(item: dict) -> dict:
     translated into Indonesian (ID), inspired by human-calibrated evaluation frameworks.
 
     Item:
-    - ID: {item['id']} ({item['timestamp']})
+    - ID: {item['id']} ({item.get('timestamp', item['id'].split('/')[-1])})
     - Slang term: {item['sl_term']} ({item['chapman_type']})
     - Source text (EN): {item['sl_text']}
     - Scene context: {item['scene_context']}
