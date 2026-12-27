@@ -1,27 +1,30 @@
 # SlangCritic-ID
 
-Diagnostic localization evaluation framework for Australian English (AU) slang translated into Indonesian (ID), built on 10 curated instances from *Back to the Outback* with reference translations and Garnida (2014) strategy annotations.
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-google--genai-orange?logo=google&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Schema-Pydantic-e92063)
+![GitHub Actions](https://img.shields.io/badge/Automation-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
-## Repository Structure
+**SlangCritic-ID** is a diagnostic localization evaluation framework for Australian English (AU) slang translated into Indonesian (ID) subtitles. Instead of producing a single opaque quality score, it pinpoints *where* a subtitle breaks down and proposes a sharper, scene-grounded Indonesian alternative.
 
-- `data/dataset_slang_au_id.json`: Curated AU-to-ID slang dataset with timestamps, scene context, and audit notes.
-- `slang_critic.py`: Gemini API evaluator using Pydantic structured outputs (`SlangCritique`).
-- `.github/workflows/evaluate.yml`: Manual GitHub Actions workflow (`workflow_dispatch`) that commits generated reports back to the repo.
-- `requirements.txt`: Python dependencies (`google-genai`, `pydantic`).
-- `outputs/critique_results.json`: Per-item diagnostic scores and evidence (generated after running the workflow).
-- `outputs/report.md`: Summary markdown table of scores, verdicts, failure modes, and suggested localizations.
+Built on curated undergraduate translation thesis data from *Back to the Outback* (Chapman, 1994; Garnida, 2014), the pipeline uses the **Gemini API** (`google-genai`) with **Pydantic** structured schemas to generate consistent JSON diagnostics and Markdown reports automatically via **GitHub Actions**.
+
+## Dataset Summary
+
+The active benchmark in `data/dataset_slang_au_id.json` contains **39 curated slang instances** extracted from *Back to the Outback*:
+
+| Slang Type (Chapman, 1994) | Count | Share |
+| --- | :---: | :---: |
+| **Primary Slang** | 33 | 84.6% |
+| **Secondary Slang** | 6 | 15.4% |
+| **Total** | **39** | **100%** |
+
+Each entry includes the utterance `id` (with movie timestamp), `slang_term`, `slang_type`, scene `context`, source line (`source_sl`), reference Indonesian subtitle (`target_tl`), `meaning_equivalence`, translation `strategy`, and an `audit_note`.
 
 ## Evaluation Rubric
 
-Each entry is evaluated across four diagnostics:
-
-- **Cultural Slang Fidelity (`0–5`)**: Captures AU slang nuance and humor without stiff literalism.
-- **Contextual Grounding (`0–5`)**: Fits character dynamics, tone, and scene action.
-- **Subtitle Register Fit (`0–5`)**: Natural for short subtitles or dialogue without over-explaining.
-- **Overall Score (`0–100`)**: Paired with a `verdict`, `failure_mode`, `diagnostic_evidence`, and `suggested_localization_id`.
-
-## Setup & Usage
-
-1. Add `GEMINI_API_KEY` under **Settings → Secrets and variables → Actions → Repository secrets**.
-2. Open **Actions → Run SlangCritic-ID → Run workflow**.
-3. Inspect the committed results in `outputs/report.md` and `outputs/critique_results.json`.
+Every subtitle is scored across four diagnostic dimensions:
+1. **Cultural Slang Fidelity (`0–5`):** Captures AU slang nuance and humor without stiff literalism.
+2. **Contextual Grounding (`0–5`):** Matches character dynamics, tone, and scene action.
+3. **Subtitle Register Fit (`0–5`):** Reads naturally for concise dialogue/subtitles without over-explaining.
+4. **Overall Score (`0–100`) & Diagnostics:** Outputs a `verdict` (`faithful`, `needs_polish`, `mistranslation`, or `strategy_mismatch`), a `failure_mode` tag, scene-grounded `diagnostic_evidence`, and a `suggested_localization_id`.
